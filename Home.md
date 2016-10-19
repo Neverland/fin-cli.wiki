@@ -12,7 +12,7 @@ init ->自动搭建项目工程
       * page(a.tpl) √
 * test (a.vue.unit.js)
 * config √
-* install（<package|fg|rs|rm ...>）
+* install（\<package|fg|rs|rm ...\>）
 * add (component)
 * remove(component)
 * publish(component)
