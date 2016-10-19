@@ -1,7 +1,6 @@
 Welcome to the fin-cli wiki!
 
 # fin-cli
------------------------
 
 ## 功能
 
