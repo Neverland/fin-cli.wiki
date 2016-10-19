@@ -1,1 +1,1 @@
-Home
+[Home](/Neverland/fin-cli/wiki)
