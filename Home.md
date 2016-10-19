@@ -15,5 +15,5 @@ init ->自动搭建项目工程
 * add (component)
 * remove(component)
 * publish(component)
-* mock(mockServer)
+* mockup(mockServer)
 * proxy(代理服务器数据) 
