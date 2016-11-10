@@ -4,7 +4,7 @@ Welcome to the fin-cli wiki!
 
 ## 功能
 
-init ->自动搭建项目工程
+* init ->自动搭建项目工程
 * create
       * component（a.vue, index.js, packge.json） √
       * component input (form.vue) √
