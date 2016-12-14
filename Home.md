@@ -9,6 +9,7 @@ Welcome to the fin-cli wiki!
       * component（a.vue, index.js, packge.json） √
       * component input (form.vue) √
       * page(a.tpl) √
+* doc √
 * test (a.vue.unit.js)
 * config √
 * install（\<package|fg|rs|rm ...\>）
