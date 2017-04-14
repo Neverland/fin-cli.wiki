@@ -9,6 +9,10 @@ Welcome to the fin-cli wiki!
       * component（a.vue, index.js, packge.json） √
       * component input (form.vue) √
       * page(a.tpl) √
+      * batch(batch create page) √
+      * index(create module index page) √
+      * mock √
+      * router √
 * doc √
 * test (a.vue.unit.js)
 * config √
