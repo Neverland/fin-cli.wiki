@@ -6,14 +6,14 @@ Welcome to the fin-cli wiki!
 
 * init ->自动搭建项目工程
 * create
-      * component（a.vue, index.js, packge.json） √
-      * component input (form.vue) √
-      * page(a.tpl) √
-      * batch(batch create page) √
-      * index(create module index page) √
-      * mock √
-      * router √
-* doc √
+    * component（a.vue, index.js, packge.json） √
+    * component input (form.vue) √
+    * page(a.tpl) √
+    * batch(batch create page) √
+    * index(create module indexpage) √
+    * mock √
+    * router √
+    * doc √
 * test (a.vue.unit.js)
 * config √
 * install（\<package|fg|rs|rm ...\>）
